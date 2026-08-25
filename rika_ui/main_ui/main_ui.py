@@ -121,18 +121,24 @@ class ConsolUI(App):
         self.current_chat = None
         self.name_input_mode = None
 
+        name_box = self.query_one("#name_box")
+        name_box.display = False
+
         self.log_message(
             "RIKA-Konsole wurde gestartet.",
             log_type="system",
         )
 
-    def on_button_pressed(self, event: Button.Pressed) -> None:
+    async def on_button_pressed(self, event: Button.Pressed) -> None:
         """Verarbeitet Klicks auf Buttons."""
 
         if event.button.id == "newchat":
             self.name_input_mode = "chat"
 
+            name_box = self.query_one("#name_box")
             name_input = self.query_one("#name_input", Input)
+
+            name_box.display = True
             name_input.value = ""
             name_input.placeholder = (
                 "Name des neuen Chats eingeben ..."
@@ -145,15 +151,18 @@ class ConsolUI(App):
             )
 
         elif event.button.id == "confirm_button":
-            self.confirm_name_input()
+            await self.confirm_name_input()
 
         elif event.button.id == "send_button":
             self.send_message()
 
-        elif event.button.id in {"chat1", "chat2"}:
+        elif (
+            event.button.id is not None
+            and event.button.id.startswith("chat_")
+        ):
             self.open_chat(event.button.label.plain)
 
-    def confirm_name_input(self) -> None:
+    async def confirm_name_input(self) -> None:
         """Verarbeitet den eingegebenen Namen."""
 
         name_input = self.query_one("#name_input", Input)
@@ -168,13 +177,19 @@ class ConsolUI(App):
             return
 
         if self.name_input_mode == "chat":
-            self.create_new_chat(entered_name)
+            chat_created = await self.create_new_chat(
+                entered_name
+            )
+
+            if not chat_created:
+                return
 
         elif self.name_input_mode == "username":
             self.log_message(
                 "Die Verarbeitung des Benutzernamens fehlt noch.",
                 log_type="warning",
             )
+            return
 
         else:
             self.log_message(
@@ -186,8 +201,11 @@ class ConsolUI(App):
         name_input.value = ""
         self.name_input_mode = None
 
-    def create_new_chat(self, chat_name: str) -> None:
-        """Erstellt einen neuen Chat mit dem eingegebenen Namen."""
+        name_box = self.query_one("#name_box")
+        name_box.display = False
+
+    async def create_new_chat(self, chat_name: str) -> bool:
+        """Erstellt einen Chat und fügt ihn der Seitenleiste hinzu."""
 
         try:
             new_chat = chat_manager.ChatRoom(name=chat_name)
@@ -198,9 +216,23 @@ class ConsolUI(App):
                     "Der Chat konnte nicht erstellt werden.",
                     log_type="error",
                 )
-                return
+                return False
 
             self.current_chat = new_chat
+
+            # Neuen Chatbutton in die linke Leiste einfügen
+            chat_sidebar = self.query_one(
+                "#chat_sidebar",
+                VerticalScroll,
+            )
+
+            await chat_sidebar.mount(
+                Button(
+                    new_chat.name,
+                    id=f"chat_{new_chat.id}",
+                    classes="chat_button",
+                )
+            )
 
             username = (
                 new_chat.local_user.username
@@ -214,11 +246,14 @@ class ConsolUI(App):
                 log_type="success",
             )
 
+            return True
+
         except Exception as error:
             self.log_message(
                 f"Fehler beim Erstellen des Chats: {error}",
                 log_type="error",
             )
+            return False
 
     def open_chat(self, chat_name: str) -> None:
         """Öffnet einen ausgewählten Chat."""

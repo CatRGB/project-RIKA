@@ -49,6 +49,27 @@ Screen {
     margin-bottom: 1;
 }
 
+/* Chatname und Benutzername */
+.chat_button {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+#name_box {
+    width: 100%;
+    height: 3;
+    margin: 1 0;
+}
+
+#name_input {
+    width: 1fr;
+}
+
+#confirm_button {
+    width: 12;
+    margin-left: 1;
+}
+
 /* Konsolen-Container links unten */
 #console_box {
     width: 100%;
