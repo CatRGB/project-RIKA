@@ -38,16 +38,6 @@ class ConsolUI(App):
                         id="newchat",
                     )
 
-                    yield Button(
-                        "Chat 1",
-                        id="chat1",
-                    )
-
-                    yield Button(
-                        "Chat 2",
-                        id="chat2",
-                    )
-
                 # RIKA-Konsole
                 with Vertical(
                     id="console_box",
@@ -116,19 +106,38 @@ class ConsolUI(App):
             classes="bottom_bar",
         )
 
-    def on_mount(self) -> None:
+    async def on_mount(self) -> None:
         """Wird ausgeführt, wenn die Oberfläche geladen wurde."""
+
         self.current_chat = None
-        self.name_input_mode = None
+        self.chats = chat_manager.load_chats()
 
         name_box = self.query_one("#name_box")
         name_box.display = False
+
+        chat_sidebar = self.query_one(
+            "#chat_sidebar",
+            VerticalScroll,
+        )
+
+        for chat in self.chats:
+            await chat_sidebar.mount(
+                Button(
+                    chat.name,
+                    id=f"chat_{chat.id}",
+                    classes="chat_button",
+                )
+            )
+
+        self.log_message(
+            f"{len(self.chats)} Chats wurden geladen.",
+            log_type="success",
+        )
 
         self.log_message(
             "RIKA-Konsole wurde gestartet.",
             log_type="system",
         )
-
     async def on_button_pressed(self, event: Button.Pressed) -> None:
         """Verarbeitet Klicks auf Buttons."""
 

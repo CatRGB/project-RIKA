@@ -4,6 +4,7 @@ from rika_core.datenbank import (
     create_chat as create_chat_in_database,
     create_local_user,
     get_local_user,
+    load_chats as load_chats_from_database,
     load_messages,
     save_message,
 )
@@ -63,6 +64,29 @@ class Message:
             "timestamp": self.timestamp.isoformat(),
         }
 
+    from rika_core.datenbank import remove_chat as remove_chat_from_database
+
+
+    def remove_chat(self) -> bool:
+        """Entfernt den Chatraum aus der Datenbank."""
+
+        if self.id is None:
+            print("Der Chatraum existiert nicht in der Datenbank.")
+            return False
+
+        deleted = remove_chat_from_database(
+            chat_id=self.id,
+            user_id=self.user_id,
+        )
+
+        if deleted:
+            print(f"Chatraum '{self.name}' wurde gelöscht.")
+            return True
+
+        print(f"Chatraum '{self.name}' konnte nicht gelöscht werden.")
+        return False
+
+
 
 class ChatRoom:
     def __init__(
@@ -76,26 +100,7 @@ class ChatRoom:
         self.message_history: list[Message] = []
         self.local_user: User | None = None
 
-        # Nur vorhandene Chats besitzen bereits Nachrichten.
-        if self.id is not None:
-            self.load_chat_history()
 
-    def create_connection():
-        password = os.getenv("DB_PASSWORD")
-
-        if not password:
-            raise RuntimeError(
-                "Die Umgebungsvariable DB_PASSWORD wurde nicht gesetzt."
-            )
-
-        return pymysql.connect(
-            host=os.getenv("DB_HOST", "mariadb"),
-            port=int(os.getenv("DB_PORT", "3306")),
-            database=os.getenv("DB_NAME", "rika"),
-            user=os.getenv("DB_USER", "rika_user"),
-            password=password,
-            cursorclass=pymysql.cursors.DictCursor,
-        )
 
     def get_or_create_local_user(self):
         """Lädt den lokalen Benutzer oder erstellt ihn."""
@@ -204,6 +209,7 @@ class ChatRoom:
         self.message_history.append(message)
         print(message)
 
+
     def load_chat_history(self):
         """Lädt den Chatverlauf aus MariaDB."""
 
@@ -223,7 +229,7 @@ class ChatRoom:
             message = Message(
                 sender=sender,
                 content=message_data["content"],
-                timestamp=message_data["timestamp"],
+                timestamp=message_data["created_at"],
             )
 
             self.message_history.append(message)
@@ -240,6 +246,61 @@ class ChatRoom:
         for message in self.message_history:
             print(message)
 
+    def load_chat(self) -> None:
+        """Lädt den Verlauf dieses Chatraums aus MariaDB."""
+
+        if self.id is None:
+            print(
+                "Der Chat besitzt keine ID und kann nicht geladen werden."
+            )
+            return
+
+        self.load_chat_history()
+
+        print(
+            f"Für Chat '{self.name}' wurden "
+            f"{len(self.message_history)} Nachrichten geladen."
+        )
+
+def load_chats() -> list[ChatRoom]:
+    """Lädt alle Chats des lokalen Benutzers aus MariaDB."""
+
+    user_data = get_local_user()
+
+    if user_data is None:
+        print("Es konnte kein lokaler Benutzer gefunden werden.")
+        return []
+
+    chat_data_list = load_chats_from_database(
+        user_id=user_data["id"],
+    )
+
+    local_user = User(
+        user_id=user_data["id"],
+        username=user_data["username"],
+        role=user_data["role"],
+        created_at=user_data.get("created_at"),
+    )
+
+    chats: list[ChatRoom] = []
+
+    for chat_data in chat_data_list:
+        chat_room = ChatRoom(
+            name=chat_data["name"],
+            chat_id=chat_data["id"],
+        )
+
+        chat_room.local_user = local_user
+        chat_room.users[local_user.username] = local_user
+
+        chats.append(chat_room)
+
+    print(
+        f"Es wurden {len(chats)} Chats für den Benutzer "
+        f"'{local_user.username}' geladen."
+    )
+
+    return chats
 
 if __name__ == "__main__":
     lobby = ChatRoom(name="Lobby")

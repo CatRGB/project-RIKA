@@ -96,20 +96,78 @@ def create_chat(chat_name: str, user_id: int) -> dict:
     finally:
         connection.close()
 
-def load_messages(chat_id: int):
+def remove_chat(chat_id: int, user_id: int) -> bool:
     connection = create_connection()
 
     try:
         with connection.cursor() as cursor:
             cursor.execute(
                 """
-                SELECT m.id, m.content, m.timestamp, u.id AS sender_id, u.username AS sender_username, u.role AS sender_role
-                FROM messages m
-                JOIN users u ON m.sender_id = u.id
-                WHERE m.chat_id = %s
-                ORDER BY m.timestamp ASC
+                DELETE FROM messages
+                WHERE chat_id = %s
                 """,
-                (chat_id,)
+                (chat_id,),
+            )
+
+            cursor.execute(
+                """
+                DELETE FROM chats
+                WHERE id = %s AND user_id = %s
+                """,
+                (chat_id, user_id),
+            )
+
+            connection.commit()
+
+            return cursor.rowcount > 0
+
+    finally:
+        connection.close()
+
+def load_messages(chat_id: int) -> list[dict]:
+    """Lädt alle Nachrichten eines Chats."""
+
+    connection = create_connection()
+
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute(
+                """
+                SELECT
+                    m.id,
+                    m.content,
+                    m.created_at,
+                    u.id AS sender_id,
+                    u.username AS sender_username,
+                    u.role AS sender_role
+                FROM messages AS m
+                JOIN users AS u
+                    ON m.sender_id = u.id
+                WHERE m.chat_id = %s
+                ORDER BY m.created_at ASC
+                """,
+                (chat_id,),
+            )
+
+            return cursor.fetchall()
+    finally:
+        connection.close()
+
+def load_chats(user_id: int) -> list[dict]:
+    """Lädt alle Chats eines Benutzers."""
+
+    connection = create_connection()
+
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute(
+                """
+                SELECT id, name, user_id, created_at, updated_at
+                FROM chats
+                WHERE user_id = %s
+                ORDER BY updated_at DESC
+                """,
+                (user_id,),
             )
 
             return cursor.fetchall()
