@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "name": "Mein Projekt",
+      "aliases": ["Projektname"],
+      "topics": [
+        {
+          "name": "Nächste Schritte",
+          "aliases": ["Plan"],
+          "overview": "Hier steht, was mein Projekt als Nächstes erreichen soll.",
+          "detail": "Hier stehen der erste kleine Schritt und woran ich erkenne, dass er fertig ist."
+        }
+      ]
+    }
+  ]
+}

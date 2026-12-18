@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "name": "Drive-Sync",
+      "aliases": [
+        "Drive Sync Service",
+        "Drive-Sync-Service"
+      ],
+      "topics": [
+        {
+          "name": "PoP",
+          "aliases": [
+            "Proof of Possession",
+            "Signatur",
+            "Signaturen"
+          ],
+          "overview": "PoP heißt Proof of Possession. Die App weist mit einer Signatur nach, dass sie den privaten Schlüssel besitzt.",
+          "detail": "Der Server prüft mit dem öffentlichen Schlüssel. Eine gültige Signatur allein sagt noch nicht, ob die Nachricht frisch ist. Dafür kann der Server eine einmalige Aufgabe stellen und nur eine frische, passende Antwort annehmen.",
+          "followups": [
+            {
+              "name": "Challenge",
+              "aliases": [
+                "Nonce",
+                "frische Aufgabe",
+                "Aufgabe vom Server",
+                "Aufgabe des Servers",
+                "Serveraufgabe"
+              ],
+              "answer": "Die Challenge ist eine frische, einmalige Aufgabe des Servers, zum Beispiel ein Zufallswert. Die App signiert die Challenge als Teil des Nachweises. Der Server prüft die Signatur und akzeptiert die passende Challenge nur einmal und innerhalb ihrer Gültigkeit. Ein Test mit falschem Schlüssel prüft etwas anderes: ob die Signatur zur erwarteten Identität passt."
+            }
+          ],
+          "quiz": {
+            "question": "Was prüft die einmalige Challenge zusätzlich zur gültigen Signatur?",
+            "options": [
+              "Wie schnell die Nachricht gesendet wurde.",
+              "Ob der Nachweis zu dieser frischen Anfrage gehört.",
+              "Ob der öffentliche Schlüssel geheim ist."
+            ],
+            "correct": 1,
+            "explanation": "Die Signatur weist den passenden privaten Schlüssel nach. Die passende, noch nicht verwendete Challenge bindet den Nachweis an diese frische Anfrage."
+          }
+        },
+        {
+          "name": "Upload",
+          "aliases": [
+            "Dateiupload",
+            "Dateien hochladen",
+            "Uploads"
+          ],
+          "overview": "Beim Upload geht es darum, Dateien zuverlässig an den Server zu übertragen.",
+          "detail": "Ein guter erster Test ist eine kleine Datei: Nach dem Upload die empfangene Datei mit dem Original vergleichen. Danach kannst du prüfen, wie sich eine unterbrochene Übertragung verhält."
+        }
+      ]
+    }
+  ]
+}

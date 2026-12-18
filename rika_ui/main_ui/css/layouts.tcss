@@ -41,18 +41,137 @@ Screen {
     width: 100%;
     height: 2fr;
     margin-bottom: 1;
+    padding: 0 1;
 }
 
 /* Buttons in der Chat-Liste */
-#chat_sidebar Button {
+#chat_sidebar > .box_title {
+    height: 1;
+}
+
+#newchat, .chat_entry {
     width: 100%;
     margin-bottom: 1;
 }
 
-/* Chatname und Benutzername */
+#newchat, .chat_row {
+    height: 3;
+}
+
+.chat_entry {
+    height: auto;
+}
+
 .chat_button {
+    width: 1fr;
+    min-width: 1;
+    text-overflow: ellipsis;
+}
+
+.chat_menu_button {
+    width: 5;
+    min-width: 5;
+    margin-left: 1;
+}
+
+#chat_actions {
+    height: auto;
+    max-height: 8;
     width: 100%;
-    margin-bottom: 1;
+}
+
+ChatActionDialog {
+    align: center middle;
+}
+
+#chat_dialog {
+    width: 56;
+    max-width: 100%;
+    height: auto;
+    padding: 1 2;
+    border: solid $accent;
+    background: $surface;
+}
+
+#chat_dialog_title {
+    width: 100%;
+    text-overflow: ellipsis;
+}
+
+#chat_dialog_buttons {
+    height: 3;
+    margin-top: 1;
+}
+
+#chat_dialog_buttons Button {
+    margin-right: 1;
+}
+
+#profile_row {
+    height: 3;
+}
+
+#local_username {
+    width: 1fr;
+    height: 3;
+    content-align: left middle;
+    text-overflow: ellipsis;
+}
+
+#edit_username {
+    width: auto;
+    min-width: 9;
+}
+
+#tutor_toggle, #tutor_code {
+    width: auto;
+    min-width: 8;
+    margin-left: 1;
+}
+
+TutorModeDialog, CodeDialog {
+    align: center middle;
+}
+
+#tutor_mode_dialog, #code_dialog {
+    width: 70;
+    max-width: 96%;
+    height: auto;
+    padding: 1 2;
+    border: solid $accent;
+    background: $surface;
+}
+
+.tutor_mode_row {
+    height: 3;
+}
+
+.tutor_mode_row Button {
+    width: auto;
+    margin-right: 1;
+}
+
+#tutor_notes_name {
+    width: 1fr;
+    margin-right: 1;
+}
+
+#code_dialog {
+    height: 85%;
+}
+
+#tutor_code_text {
+    height: 1fr;
+    margin-top: 1;
+}
+
+#code_dialog_buttons {
+    height: 3;
+    margin-top: 1;
+}
+
+#code_dialog_buttons Button {
+    margin-right: 1;
 }
 
 #name_box {
@@ -66,7 +185,7 @@ Screen {
 }
 
 #confirm_button {
-    width: 12;
+    width: 19;
     margin-left: 1;
 }
 
@@ -94,18 +213,26 @@ Screen {
 /* Chatverlauf */
 #chat_history {
     height: 1fr;
-    padding: 1;
+    padding: 0 1;
+    overflow-x: hidden;
 }
 
 /* Eingabebereich unten */
 #input_row {
     width: 100%;
-    height: 3;
+    height: 6;
 }
 
 /* Texteingabe */
 #message_input {
     width: 1fr;
+    height: 100%;
+    border: round #83949d;
+    background: #23292c;
+}
+
+#message_input:focus {
+    border: round #74b5e5;
 }
 
 /* Senden-Button */
@@ -120,4 +247,9 @@ Screen {
     height: 1;
     content-align: center middle;
     color: white;
+}
+#thinking_indicator {
+    height: 1;
+    color: #b1dbca;
+    padding: 0 1;
 }

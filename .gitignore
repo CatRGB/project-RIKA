@@ -1,2 +1,7 @@
 # MariaDB-Datenverzeichnis
 /rika-database/
+
+# Lokale Python- und RIKA-Dateien
+__pycache__/
+*.py[cod]
+.env

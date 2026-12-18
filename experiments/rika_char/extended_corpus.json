@@ -1,0 +1,246 @@
+{
+  "train": [
+    {
+      "id": "schwimmbad",
+      "text": "Noch vor Sonnenaufgang war das Wasser im Freibad in Bewegung. Der Hausmeister zog mit einem langen Kescher Blätter von der Oberfläche und schob anschließend das blaue Tor auf. Zwei Stammgäste warteten bereits. Sie grüßten einander, ohne das Gespräch vom vergangenen Montag wieder aufzunehmen."
+    },
+    {
+      "id": "schaufenster",
+      "text": "Im geschlossenen Laden brannte noch die Schaufensterbeleuchtung. Zwischen den Schuhen stand eine winzige Pappburg mit einem schrägen Turm. Auf dem Heimweg hatte Nele sie tagelang übersehen. Erst als jemand eine gelbe Figur auf die Mauer setzte, blieb sie stehen und machte ein Foto."
+    },
+    {
+      "id": "tunnel",
+      "text": "Der Radweg verschwand für einige Meter in einem alten Bahntunnel. An der Decke tropfte Wasser, und jedes Geräusch kam von den Wänden zurück. Hinter dem Ausgang veränderte sich die Luft sofort. Auf der Wiese lag Sonne, während die letzten Meter des Tunnels noch im Halbdunkel standen."
+    },
+    {
+      "id": "marmelade",
+      "text": "Pflaumen lassen sich leichter entsteinen, wenn sie nicht direkt aus dem Kühlschrank kommen. Schneide das Obst in Stücke und wiege erst danach die benötigte Menge ab. Für ein gleichmäßiges Ergebnis sollte der Topf nicht zu voll sein. Beschrifte die fertig abgefüllten Gläser mit Sorte und Datum."
+    },
+    {
+      "id": "obstgarten",
+      "text": "Die Familie hatte die Leiter an den jüngsten Baum gestellt. Dort hingen nur drei Äpfel, aber für die Kinder waren es die ersten Früchte aus dem eigenen Garten. Der Vater reichte jedem ein Stück und legte den letzten Apfel in die Kiste für die Nachbarin, die den Baum geschenkt hatte."
+    },
+    {
+      "id": "genehmigung",
+      "text": "Ihr Antrag ist eingegangen und wird unter dem angegebenen Aktenzeichen geführt. Die eingereichten Zeichnungen sind lesbar, jedoch fehlt die Unterschrift auf dem letzten Blatt. Bitte schicken Sie nur dieses Blatt erneut. Eine zusätzliche Kopie des vollständigen Antrags brauchen Sie nicht einzureichen."
+    },
+    {
+      "id": "flugpapier",
+      "text": "Falte das Blatt der Länge nach und öffne es wieder. Führe die beiden oberen Ecken bis zur Mittellinie und drücke die Falten mit dem Daumen fest. Beide Flügel sollten am Schluss gleich breit sein. Wenn der Papierflieger zur Seite zieht, kontrolliere zuerst, ob eine Kante weiter hochsteht als die andere."
+    },
+    {
+      "id": "winterdienst",
+      "text": "Der erste Räumwagen wurde bereits um fünf Uhr gehört. Zu dieser Zeit lagen in den Seitenstraßen noch frische Spuren von Hasen. Auf dem Bürgersteig knirschte der Schnee unter den Schuhen. Erst am späten Vormittag rutschten die schweren weißen Platten von den nach Süden gerichteten Dächern."
+    },
+    {
+      "id": "chorabend",
+      "text": "Im Probenraum war es zu kühl, um in der Pause sitzen zu bleiben. Einige sangen das Ende der Strophe noch einmal leise im Stehen. Die Leiterin bat schließlich darum, den Einsatz nicht lauter, sondern gemeinsam zu beginnen. Beim dritten Versuch war der erste Ton klar, obwohl niemand mehr Kraft eingesetzt hatte."
+    },
+    {
+      "id": "blumentreppe",
+      "text": "Stelle das niedrigste Gefäß vor die Stufe und das höchste in die Ecke dahinter. So fallen die kleineren Pflanzen nicht in den Schatten der größeren. Lass zwischen den Töpfen eine Handbreit Platz. Dann kannst du die Gießkanne abstellen, ohne jedes Mal eines der Gefäße verschieben zu müssen."
+    },
+    {
+      "id": "telefonnotiz",
+      "text": "Hallo Petra, der Monteur kommt am Mittwoch zwischen acht und zehn. Der Zugang zur Garage muss in dieser Zeit frei bleiben. Falls du früher losmusst, kann ich den Schlüssel am Dienstagabend abholen. Gib mir bis morgen kurz Bescheid, damit wir nicht beide auf dieselbe Übergabe warten."
+    },
+    {
+      "id": "drehtuer",
+      "text": "Die Hoteltür drehte sich langsamer als erwartet. Ein Kind lief draußen eine Weile parallel zum Glas und hielt einen gelben Luftballon fest. Dann trat es zur Seite, weil eine Reisegruppe mit Koffern auf den Eingang zuging. Der Ballon war noch zu sehen, als die Gruppe längst in der Halle angekommen war."
+    },
+    {
+      "id": "erntemeldung",
+      "text": "Die Obstannahme nimmt ab kommender Woche auch kleine Mengen an. Vermischte Sorten werden in einer gemeinsamen Kiste gewogen. Faule Früchte müssen vor der Anlieferung aussortiert werden. Wer leere Kisten mitnehmen möchte, kann sie am Ausgabefenster gegen Pfand ausleihen."
+    },
+    {
+      "id": "glasur",
+      "text": "Rühre den Zitronensaft löffelweise in den Puderzucker. Für eine dicke Glasur reichen oft schon wenige Tropfen mehr, als man zuerst vermutet. Bestreiche die Kekse erst, wenn sie vollständig ausgekühlt sind. Auf warmem Gebäck wird die Mischung schnell dünn und läuft in die Zwischenräume."
+    },
+    {
+      "id": "brunnen",
+      "text": "Der alte Brunnen war nach der Sanierung zum ersten Mal wieder in Betrieb. Aus der Mitte stieg eine niedrige Fontäne, gerade hoch genug, um im Wind ein wenig zu sprühen. Zwei Spatzen warteten am Rand. Die meisten Passanten gingen vorbei, ohne zu bemerken, wie gründlich das Wasser die Geräusche der Straße überdeckte."
+    },
+    {
+      "id": "schluesseldienst",
+      "text": "Für die Übergabe der Schlüssel brauchen wir eine kurze Bestätigung per Nachricht. Bitte notieren Sie auch, wie viele Exemplare Sie erhalten haben. Wenn etwas fehlt, melden Sie sich am selben Tag bei der Verwaltung. Ein Foto der Schlüssel ist nicht nötig und soll nicht verschickt werden."
+    },
+    {
+      "id": "kissen",
+      "text": "Lege die Stoffteile mit den schönen Seiten aufeinander. Stecke zuerst die Ecken fest und lasse an einer Kante eine Öffnung zum Wenden. Ziehe nicht am Stoff, während du nähst. An der offenen Stelle kannst du den Kissenbezug später mit kleinen Stichen von Hand schließen."
+    },
+    {
+      "id": "kleineinsel",
+      "text": "Beim Abstieg vom Aussichtspunkt fiel auf, dass die Insel keineswegs flach war. Vom Wasser aus hatte man nur den schmalen Saum mit den Bootshäusern gesehen. Weiter oben gab es Felder, eine Wiese mit Ziegen und eine windschiefe Hütte, hinter der jemand eine rote Gießkanne vergessen hatte."
+    },
+    {
+      "id": "sitzordnung",
+      "text": "Für den Vortrag stellen wir die Stühle in Reihen, lassen aber auf beiden Seiten einen Gang frei. In der Pause können die Leute im Foyer bleiben. Die kleine Tür neben der Bühne soll während der Veranstaltung offen bleiben, damit das Team bei Bedarf leise in den Nebenraum wechseln kann."
+    },
+    {
+      "id": "backblech",
+      "text": "Schiebe das leere Blech nicht zum Vorheizen in den Ofen. Der Teig lässt sich besser verteilen, wenn das Blech kühl und trocken ist. Fette die Ränder besonders gründlich ein. Wenn der Kuchen nach dem Backen festklebt, warte einige Minuten, bevor du mit einem Messer am Rand entlangfährst."
+    },
+    {
+      "id": "glasvitrine",
+      "text": "In der Vitrine lagen drei kleine Werkzeuge aus Knochen, neben denen ein grober Stein fast unauffällig wirkte. Die Aufsicht erzählte, dass Besucher gerade den Stein am häufigsten fotografierten. Er hatte ein Gesicht, wenn man ihn schräg von links ansah. Von der anderen Seite war davon nichts zu erkennen."
+    },
+    {
+      "id": "farbenplan",
+      "text": "Für den nächsten Entwurf bitte dieselben Symbole verwenden wie im Aushang vom Mai. Rot bleibt für Änderungen reserviert, grau kennzeichnet Hinweise ohne Handlungsbedarf. Setze daneben immer einen kurzen Text, damit die Bedeutung auch ohne die Farbunterscheidung klar ist."
+    },
+    {
+      "id": "kuendigung",
+      "text": "Die Abmeldung ist zum Ende des Monats eingetragen. Sie können das Angebot bis dahin unverändert nutzen. Falls Sie eine neue Kontaktadresse angeben möchten, schicken Sie uns diese bitte bis zur letzten Woche. Eine weitere Nachricht ist nicht erforderlich, wenn die bisherige Adresse gültig bleibt."
+    },
+    {
+      "id": "bachufer",
+      "text": "Als das Schilf gemäht wurde, tauchte am Ufer ein schmales Brett auf. Es war grün vor Algen und führte nur bis zur Mitte des Bachs. Der Junge kam drei Tage hintereinander zurück und sah nach, ob sich das Brett bewegt hatte. Am vierten Tag war es fort, wahrscheinlich vom Regen fortgespült."
+    },
+    {
+      "id": "treffpunkt",
+      "text": "Wenn das Café am Dienstag zu voll ist, treffen wir uns am Eingang zum Park. Die beiden Bänke unter der Platane sind leicht zu finden. Warte nicht länger als zehn Minuten, falls ich später komme. Ich rufe unterwegs an, sobald ich weiß, wie lange die Fahrt noch dauert."
+    },
+    {
+      "id": "bleistifttest",
+      "text": "Zeichne zunächst drei Linien mit leichtem Druck. Leg dann ein Stück Papier darüber und reibe mit der flachen Hand über die Stelle. Wenn die Linien stark abfärben, greif für den nächsten Versuch zu einem härteren Bleistift. Bewahre die beiden Muster zum direkten Vergleich nebeneinander auf."
+    },
+    {
+      "id": "beetwinter",
+      "text": "Kurz vor dem Frost wurden die letzten Bohnen geerntet. Hinter dem Haus standen noch die kahlen Stangen, an denen sich trockene Ranken hielten. Am Morgen waren deren Schatten so scharf auf der Hauswand zu sehen, dass sie aus der Ferne wie eine schwarze Zeichnung wirkten."
+    },
+    {
+      "id": "protokollrunde",
+      "text": "Die Runde begann mit zwei Rückfragen zum letzten Protokoll. Die erste betraf ein Datum, die zweite den Namen der zuständigen Stelle. Beide Punkte wurden berichtigt. Über die neuen Vorschläge stimmen wir erst ab, wenn die überarbeitete Fassung an alle Beteiligten verteilt worden ist."
+    },
+    {
+      "id": "packliste",
+      "text": "Verteile schwere Dinge im Rucksack so, dass sie möglichst dicht am Rücken liegen. Die Regenjacke gehört nicht ganz nach unten, weil sie bei einem Schauer schnell erreichbar sein sollte. Den Schlüssel steckst du am besten in ein Innenfach. Dort kann er nicht herausfallen, wenn du nach der Trinkflasche greifst."
+    },
+    {
+      "id": "schotterplatz",
+      "text": "Auf dem Platz vor der alten Fabrik standen die ersten Umzugswagen seit dem frühen Morgen. Zwischen den parkenden Wagen hatte sich eine Regenpfütze gebildet. Als eine Möwe darüberflog, sah man kurz sowohl den Vogel als auch sein Spiegelbild. Im nächsten Moment fuhr ein Fahrrad durch das Wasser."
+    },
+    {
+      "id": "werkstatttermin",
+      "text": "Für den Reifenwechsel rechnen wir mit etwa einer halben Stunde. Wenn Sie den Wagen am Morgen abstellen möchten, hinterlassen Sie den Schlüssel bitte am Empfang. Wir rufen an, sobald das Fahrzeug abholbereit ist. Arbeiten, die nicht vereinbart wurden, besprechen wir zuerst mit Ihnen."
+    },
+    {
+      "id": "tonteller",
+      "text": "Spüle den flachen Teller nur mit einem weichen Schwamm und trockne ihn von Hand ab. Die unglasierte Unterseite sollte nicht lange im Wasser liegen. Wenn sich am Rand ein dunkler Fleck bildet, lass das Stück zunächst vollständig trocknen. Erst danach lässt sich erkennen, ob eine weitere Reinigung nötig ist."
+    },
+    {
+      "id": "glockenschlag",
+      "text": "Um sechs schlug die kleine Glocke einmal, und die Betreiberin des Kiosks klappte die Fensterläden zu. Der Platz leerte sich nicht sofort. Eine Gruppe blieb am Brunnen stehen und ordnete die Fahrräder neu, damit sie gemeinsam losfahren konnte. Die letzte Person trug einen Helm mit einem Riss im Aufkleber."
+    },
+    {
+      "id": "kursanmeldung",
+      "text": "Die Plätze für den Zeichenkurs werden in der Reihenfolge der Anmeldungen vergeben. Bitte geben Sie an, an welchen Abenden Sie teilnehmen können. Eine Materialliste folgt, sobald die Gruppen feststehen. Wenn ein Termin nicht zustande kommt, erhalten Sie vor dem ersten Kursabend eine Nachricht."
+    },
+    {
+      "id": "kartenfalten",
+      "text": "Schneide den Karton auf die passende Größe und markiere den Falz mit einem Lineal. Fahre mit der stumpfen Seite eines Messers vorsichtig darüber, damit der Karton beim Knicken nicht ungleichmäßig bricht. Für glänzendes Papier lohnt sich ein Probestück, weil man dort Druckstellen leichter erkennt."
+    },
+    {
+      "id": "antenne",
+      "text": "Der Techniker stieg auf das flache Dach und fand die Ursache nach wenigen Minuten. Die Halterung war fest, aber ein Zweig hatte sich zwischen zwei Leitungen geschoben. Vom Hof aus erkannte man nur seine ausgestreckte Hand. Dann war ein kurzes Knacken zu hören, und der Zweig fiel neben die Mülltonne."
+    },
+    {
+      "id": "abstimmung",
+      "text": "Die Abstimmung findet am Monatsende schriftlich statt. Jede Wohnung kann eine Stimme abgeben. Ein leerer Stimmzettel zählt als Enthaltung. Vorschläge, die nach dem angegebenen Stichtag eingehen, werden nicht in die laufende Runde aufgenommen und können für die nächste Versammlung vorgemerkt werden."
+    },
+    {
+      "id": "parkweg",
+      "text": "Der Plan am Parkeingang zeigte noch den ehemaligen Pavillon. Heute stand an der Stelle eine breite Holzbank, die sich mittags im Schatten einer Kastanie befand. Ein Mann legte dort sein Buch ab und ging zum Wasserspender. Als er zurückkam, saß auf der Lehne eine Amsel, die ihm keinen Platz machen wollte."
+    },
+    {
+      "id": "gasthaus",
+      "text": "Wir sind gut angekommen und haben das Zimmer schon bezogen. Unten im Gasthaus gibt es ab halb sieben etwas Warmes. Falls du noch im Zug sitzt, sag kurz Bescheid. Dann frage ich, ob wir dir eine Portion zurückstellen lassen können, bevor die Küche am Abend schließt."
+    },
+    {
+      "id": "papierlager",
+      "text": "Die Kartons sollen bis zur Abholung in der oberen Halle bleiben. Stapelt höchstens vier aufeinander und stellt die schweren nach unten. Für die Zählung genügt ein Eintrag pro Stapel. Bitte lasst die gelb markierte Fläche an der Tür frei, damit der Rollwagen ohne Umweg durchkommt."
+    },
+    {
+      "id": "orden",
+      "text": "Auf der Rückseite der Medaille standen weder ein Name noch ein Datum. Nur am Rand hatte jemand mit einem spitzen Gegenstand drei kurze Striche eingeritzt. Die Sammlerin maß den Durchmesser, drehte die Medaille um und schob vorsichtig ein Blatt darunter. Mehr wollte sie an diesem Abend nicht damit machen."
+    },
+    {
+      "id": "fahrradkette",
+      "text": "Wische die trockene Kette zuerst mit einem alten Tuch ab. Dreh dabei die Pedale langsam rückwärts und halte die Finger von den Zahnrädern fern. Gib das Öl sparsam auf die einzelnen Rollen. Überschüssiges Öl lässt sich nach ein paar Umdrehungen mit der sauberen Seite des Tuchs abnehmen."
+    },
+    {
+      "id": "fussmatte",
+      "text": "Die Fußmatte vor der Wohnung sah neu aus, aber unter der dicken Kante klebte ein eingerissener Zettel. Darauf stand die Nummer eines alten Zimmers. Lene erinnerte sich an die Pension am See, in der die Matten im Flur genau gleich aussahen. Sie steckte den Zettel zurück unter die Kante."
+    },
+    {
+      "id": "einkauf",
+      "text": "Kannst du auf dem Heimweg bitte Haferflocken, frisches Brot und eine Packung Hefe mitbringen? Für den Teig reicht ein kleines Päckchen. Wenn es nur Trockenhefe gibt, ist das auch in Ordnung. Ich habe noch genug Mehl da und kann sofort anfangen, sobald du zurück bist."
+    },
+    {
+      "id": "bildwechsel",
+      "text": "Nach dem Ende der Ausstellung werden die Rahmen zuerst beschriftet und erst danach von der Wand genommen. Lehnt nichts direkt an die Fensterscheibe. Im Raum neben der Treppe liegen Decken bereit. Nutzt diese zwischen den Rahmen, damit die Oberflächen sich beim Transport nicht berühren."
+    },
+    {
+      "id": "kofferfund",
+      "text": "Auf dem Dachboden entdeckte Kim einen kleinen Koffer aus festem Stoff. Die beiden Schnallen lösten sich mit einem leisen Klick. Darin lag kein altes Kleid, wie sie gehofft hatte, sondern eine sorgfältig gefaltete Landkarte. In der rechten Ecke war mit Tinte ein Kreis um eine Straße gezogen."
+    },
+    {
+      "id": "gartenwasser",
+      "text": "Gieße frisch gesetzte Kräuter am Anfang etwas häufiger, aber lass kein Wasser im Übertopf stehen. Drücke die Erde nach dem Einsetzen leicht an und warte, bis sie sich gesetzt hat. Stelle den Topf bei starkem Mittagssonnenschein zunächst in den Halbschatten, besonders wenn die Wurzeln noch kurz sind."
+    },
+    {
+      "id": "wagenhalle",
+      "text": "In der Wagenhalle roch es nach nassem Holz und Metall. Ganz hinten wartete ein Fahrzeug, dessen Seitenwände man für die Reparatur abgenommen hatte. Durch das fehlende Blech fiel Licht auf den staubigen Boden. An der Stelle, an der früher die Tür saß, hing ein laminiertes Schild mit dem nächsten Werkstatttermin."
+    }
+  ],
+  "test": [
+    {
+      "id": "uhrmacher",
+      "text": "Hinter dem Ladenfenster standen fünf Uhren, und keine zeigte dieselbe Zeit. Die jüngste Mitarbeiterin erklärte, man habe sie absichtlich nacheinander angehalten. So ließen sich die Zeiger leichter vergleichen. Ein Passant blieb trotzdem lange stehen und versuchte, sich für eine der angezeigten Zeiten zu entscheiden."
+    },
+    {
+      "id": "probeversand",
+      "text": "Vor dem Verschicken der Muster wird jedes Glas einmal gewogen. Notiere das Ergebnis direkt auf dem Begleitzettel, nicht auf dem Deckel. Trenne Gläser mit gleichem Inhalt durch ein Stück Papier. Falls beim Auspacken eine Zuordnung unklar ist, hilft die Nummer auf dem Boden weiter."
+    },
+    {
+      "id": "hausbrief",
+      "text": "Liebe Nachbarinnen und Nachbarn, am Samstag wird das Treppengeländer im Erdgeschoss gestrichen. Benutzt an diesem Tag, wenn möglich, den Eingang zum Hof. Die untere Etage bleibt zugänglich. Achtet bitte darauf, dass Mäntel und Taschen nicht an das frisch gestrichene Geländer geraten."
+    },
+    {
+      "id": "kanalfahrt",
+      "text": "Auf Höhe der hohen Pappeln verlangsamte der Schiffer die Fahrt. Ein anderer Kahn kam aus der engen Biegung entgegen. Die beiden nickten sich kaum sichtbar zu. Kurz darauf lief das aufgewühlte Wasser gegen die Uferkante, und aus dem schmalen Graben sprangen mehrere kleine Frösche ins Gras."
+    },
+    {
+      "id": "saatpapier",
+      "text": "Reiße das Papier in kleine Stücke und weiche es in einer Schüssel ein. Drücke später so viel Wasser heraus, dass die Masse noch feucht bleibt. Lege sie dünn auf ein Tuch und verteile die Saat erst darüber. An einem luftigen Ort trocknet das Blatt gleichmäßiger als auf einer warmen Heizung."
+    },
+    {
+      "id": "wertung",
+      "text": "Die Jury hat die Entwürfe unabhängig voneinander bewertet. In der nächsten Runde werden nur die Arbeiten besprochen, zu denen noch Rückfragen offen sind. Die eingeladenen Teams bekommen jeweils dieselbe Redezeit. Ergebnisse werden erst bekannt gegeben, wenn alle Gespräche abgeschlossen sind."
+    },
+    {
+      "id": "foyer",
+      "text": "Im Foyer stand eine Schale mit Zitronen. Niemand wusste, ob sie zur Dekoration gehörten oder mitgenommen werden durften. Gegen Ende des Abends war der Boden der Schale zu sehen. Daneben hatte jemand eine Visitenkarte mit einem handgeschriebenen Dank unter den Rand geschoben."
+    },
+    {
+      "id": "regler",
+      "text": "Dreh den Regler vor dem ersten Versuch ganz nach links. Schalte das Gerät ein und verändere die Einstellung langsam. Wenn du zwischen zwei Stufen kaum einen Unterschied bemerkst, markiere die niedrigere. Wiederhole die Messung erst, wenn das Gerät wieder abgekühlt ist."
+    },
+    {
+      "id": "feierplanung",
+      "text": "Du musst für Freitag keine Getränke einkaufen. Wir bringen Saft und Mineralwasser mit und stellen beides vor Beginn in den kleinen Kühlschrank. Könntest du noch ein paar Gläser aus dem oberen Regal holen? Die hohen sind dafür besser geeignet als die flachen Becher auf der Theke."
+    },
+    {
+      "id": "mauersegler",
+      "text": "An der Ecke des Rathauses kreiste ein Schwarm Mauersegler. Bei jeder Wende verschwand er kurz hinter dem Giebel und kam eine Etage tiefer wieder zum Vorschein. Eine Besucherin zählte bei jedem Vorbeiflug neu. Als sie endlich dieselbe Zahl zweimal hatte, waren die Vögel schon in Richtung Fluss abgezogen."
+    },
+    {
+      "id": "rahmensuche",
+      "text": "Miss die Breite an mehreren Stellen, bevor du den Zuschnitt bestellst. Bei einem alten Rahmen kann die Öffnung oben schmaler sein als unten. Schreib das kleinste Maß auf und prüfe anschließend die Höhe auf dieselbe Weise. Etwas Spiel ist sinnvoll, damit sich die Rückwand ohne Druck einsetzen lässt."
+    },
+    {
+      "id": "sendeplan",
+      "text": "Die Redaktion zieht die Aufzeichnung für die nächste Ausgabe auf Donnerstag vor. Alle gesprochenen Beiträge sollen bis Mittwochmittag eintreffen. Bitte sendet die Tondatei und den Titel getrennt voneinander. Wer noch an der Einleitung arbeitet, kann einstweilen eine kurze Inhaltsangabe schicken."
+    }
+  ]
+}

@@ -6,7 +6,11 @@ from rika_core.datenbank import (
     get_local_user,
     load_chats as load_chats_from_database,
     load_messages,
+    remove_chat as remove_chat_from_database,
+    rename_chat as rename_chat_in_database,
+    rename_local_user,
     save_message,
+    save_tutor_exchange,
 )
 
 
@@ -64,29 +68,6 @@ class Message:
             "timestamp": self.timestamp.isoformat(),
         }
 
-    from rika_core.datenbank import remove_chat as remove_chat_from_database
-
-
-    def remove_chat(self) -> bool:
-        """Entfernt den Chatraum aus der Datenbank."""
-
-        if self.id is None:
-            print("Der Chatraum existiert nicht in der Datenbank.")
-            return False
-
-        deleted = remove_chat_from_database(
-            chat_id=self.id,
-            user_id=self.user_id,
-        )
-
-        if deleted:
-            print(f"Chatraum '{self.name}' wurde gelöscht.")
-            return True
-
-        print(f"Chatraum '{self.name}' konnte nicht gelöscht werden.")
-        return False
-
-
 
 class ChatRoom:
     def __init__(
@@ -136,7 +117,7 @@ class ChatRoom:
             print(f"Der Chatraum '{self.name}' existiert bereits.")
             return
 
-        user = self.get_or_create_local_user()
+        user = self.local_user or self.get_or_create_local_user()
 
         chat_data = create_chat_in_database(
             chat_name=self.name,
@@ -150,6 +131,12 @@ class ChatRoom:
             f"Neuer Chatraum '{self.name}' wurde erstellt. "
             f"{user.username} ist beigetreten."
         )
+
+    def set_local_user(self, user: User) -> None:
+        if self.local_user is not None:
+            self.users.pop(self.local_user.username, None)
+        self.local_user = user
+        self.users[user.username] = user
 
     def join_room(self, user: User):
         """Fügt einen Benutzer zum Chatraum hinzu."""
@@ -171,7 +158,7 @@ class ChatRoom:
         del self.users[user.username]
         print(f"{user.username} hat den Raum '{self.name}' verlassen.")
 
-    def broadcast_message(self, sender: User, content: str):
+    def broadcast_message(self, sender: User, content: str) -> Message | None:
         """Speichert eine neue Nachricht in MariaDB."""
 
         if self.id is None:
@@ -207,8 +194,32 @@ class ChatRoom:
         )
 
         self.message_history.append(message)
-        print(message)
+        return message
 
+
+    def record_tutor_exchange(self, content: str, response: str) -> tuple[Message, Message]:
+        if self.id is None or self.local_user is None or self.local_user.id is None:
+            raise ValueError("Ein lokales Profil und ein gespeicherter Chat sind nötig.")
+        tutor_id = save_tutor_exchange(self.id, self.local_user.id, content, response)
+        exchange = (
+            Message(self.local_user, content),
+            Message(User("RIKA Tutor", "assistant", tutor_id), response),
+        )
+        self.message_history.extend(exchange)
+        return exchange
+
+    def rename(self, name: str) -> bool:
+        if self.id is None or self.local_user is None or self.local_user.id is None:
+            return False
+        if not rename_chat_in_database(self.id, self.local_user.id, name):
+            return False
+        self.name = name
+        return True
+
+    def remove(self) -> bool:
+        if self.id is None or self.local_user is None or self.local_user.id is None:
+            return False
+        return remove_chat_from_database(self.id, self.local_user.id)
 
     def load_chat_history(self):
         """Lädt den Chatverlauf aus MariaDB."""
@@ -262,6 +273,27 @@ class ChatRoom:
             f"{len(self.message_history)} Nachrichten geladen."
         )
 
+def _to_user(row: dict) -> User:
+    return User(username=row["username"], role=row["role"], user_id=row["id"],
+                created_at=row.get("created_at"))
+
+
+def load_local_user() -> User | None:
+    row = get_local_user()
+    return _to_user(row) if row is not None else None
+
+
+def create_user(username: str) -> User:
+    return _to_user(create_local_user(username))
+
+
+def rename_user(user: User, username: str) -> User:
+    if user.id is None:
+        raise ValueError("Der lokale Benutzer braucht eine Datenbank-ID.")
+    rename_local_user(user.id, username)
+    return User(username, user.role, user.id, user.created_at)
+
+
 def load_chats() -> list[ChatRoom]:
     """Lädt alle Chats des lokalen Benutzers aus MariaDB."""
 
@@ -290,8 +322,7 @@ def load_chats() -> list[ChatRoom]:
             chat_id=chat_data["id"],
         )
 
-        chat_room.local_user = local_user
-        chat_room.users[local_user.username] = local_user
+        chat_room.set_local_user(local_user)
 
         chats.append(chat_room)
 

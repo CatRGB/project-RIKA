@@ -1,0 +1,94 @@
+{
+  "train": [
+    {
+      "id": "regen",
+      "text": "Nach dem Regen stand Wasser in den Fugen. Mara stellte den Blumentopf unter das Dach und wischte die Fensterbank trocken. Gegen Abend wurde der Hof wieder hell."
+    },
+    {
+      "id": "post",
+      "text": "Der Umschlag lag auf der Treppe. Auf der Rückseite stand nur eine kurze Notiz: Bitte erst am Freitag öffnen. Ich legte ihn neben die Schale mit den Schlüsseln."
+    },
+    {
+      "id": "zugplan",
+      "text": "Am Bahnhof war der Fahrplan hinter Glas kaum zu lesen. Ein Mitarbeiter erklärte ruhig, dass der nächste Zug vom anderen Gleis fährt. Zum Umsteigen blieben sieben Minuten."
+    },
+    {
+      "id": "teekanne",
+      "text": "Der Tee braucht vier Minuten. Bevor du das Wasser aufgießt, spüle die Kanne einmal warm aus. Stell eine kleine Tasse bereit, dann kannst du zum Schluss probieren."
+    },
+    {
+      "id": "werkbank",
+      "text": "Die Schraube sitzt zu fest. Nimm einen passenden Schlüssel und halte das Brett mit der anderen Hand. Wenn das Holz knackt, leg das Werkzeug lieber kurz beiseite."
+    },
+    {
+      "id": "notiz",
+      "text": "Schreib bitte auf, was sich heute geändert hat. Markiere offene Fragen mit einem Stern und streiche nichts, bevor wir den neuen Stand gemeinsam geprüft haben."
+    },
+    {
+      "id": "mittag",
+      "text": "Wir müssen nicht vor zwölf los. Falls du vorher Hunger bekommst, liegt Brot im Korb. Die Suppe steht noch auf dem Herd und lässt sich schnell wieder warm machen."
+    },
+    {
+      "id": "museum",
+      "text": "Im kleinen Museum hängt ein Foto vom alten Hafen. Auf dem Bild steht ein Kran, wo heute die Kinder spielen. Der Begleittext beschreibt, wie die Halle damals genutzt wurde."
+    },
+    {
+      "id": "ordner",
+      "text": "Zuerst den Ordner öffnen und eine Kopie anlegen. Den Namen der Kopie so wählen, dass man sie später leicht wiederfindet. Erst dann die Änderungen in der Kopie ausprobieren."
+    },
+    {
+      "id": "wiese",
+      "text": "Am Rand der Wiese blieb der Hund stehen. Zwei Krähen hüpften ins hohe Gras, während der Wind durch die Hecke zog. Wir warteten einen Moment, bevor wir weitergingen."
+    },
+    {
+      "id": "termin",
+      "text": "Passt dir der Donnerstag? Am Vormittag bin ich schon unterwegs, aber ab drei habe ich Zeit. Schick mir kurz den Ort, dann plane ich den Rückweg gleich mit ein."
+    },
+    {
+      "id": "buehne",
+      "text": "Die Probe begann ohne Musik. Zuerst lief jede Person einmal über die Bühne. Danach sprach die Gruppe den letzten Satz zusammen und achtete darauf, am gleichen Punkt aufzuhören."
+    },
+    {
+      "id": "karten",
+      "text": "Auf dem Küchentisch lagen drei Karten. Die rote gehörte zum Garten, die blaue zum Schuppen. Die weiße Karte ließen wir liegen, weil niemand wusste, wofür sie gedacht war."
+    },
+    {
+      "id": "licht",
+      "text": "Beim Lesen warf die Lampe einen Schatten auf die Seite. Ich drehte den Schirm ein wenig und zog den Stuhl näher ans Fenster. Nun war auch die kleine Schrift gut zu erkennen."
+    },
+    {
+      "id": "telefon",
+      "text": "Danke für den Anruf. Ich kann die Frage nicht sofort beantworten, aber ich schaue nach. Wenn ich etwas Verlässliches finde, melde ich mich morgen mit den genauen Angaben."
+    },
+    {
+      "id": "zimmer",
+      "text": "Das Zimmer war leer bis auf eine Kiste. Darin lagen ein Schal, zwei leere Hefte und ein altes Foto. Lina nahm das Foto heraus und stellte die Kiste zurück an die Wand."
+    }
+  ],
+  "test": [
+    {
+      "id": "bruecke",
+      "text": "Unter der Brücke wurde es plötzlich leise. Vom Ufer aus sah man die kleinen Wellen gegen einen flachen Stein laufen. Als der Wind nachließ, hörten wir wieder Stimmen vom Weg."
+    },
+    {
+      "id": "rezept",
+      "text": "Leg die Birnen in eine flache Form und gib einen Löffel Wasser dazu. Nach einer Viertelstunde kannst du mit einer Gabel prüfen, ob sie weich genug sind."
+    },
+    {
+      "id": "besprechung",
+      "text": "Ich habe für das Gespräch morgen eine Liste vorbereitet. Den ersten Punkt würde ich gern gemeinsam klären. Die übrigen Fragen können wir auch am Ende noch kurz durchgehen."
+    },
+    {
+      "id": "bibliothek",
+      "text": "An der Tür hing ein Zettel mit den neuen Öffnungszeiten. Wer ein Buch zurückbringen wollte, konnte es in die Kiste links neben dem Eingang legen."
+    },
+    {
+      "id": "schublade",
+      "text": "Die Schublade klemmte nur auf einer Seite. Nach dem Ausräumen ließ sie sich wieder ohne Kraft öffnen. Ganz hinten hatte sich ein kleiner Bleistift quergelegt."
+    },
+    {
+      "id": "paket",
+      "text": "Heute kam das Paket noch nicht an. Wenn es morgen vor der Mittagspause gebracht wird, lege ich es auf den Tisch im Flur. Du musst dafür nicht extra warten."
+    }
+  ]
+}
